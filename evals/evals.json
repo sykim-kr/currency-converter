@@ -1,0 +1,23 @@
+{
+  "skill_name": "currency-converter",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "5만원 달러로 얼마야?",
+      "expected_output": "50,000 KRW를 USD와 CNY로 변환한 결과를 실시간 환율 기반으로 보여준다",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "100달러가 원화로 얼마인지 알려줘",
+      "expected_output": "100 USD를 KRW와 CNY로 변환한 결과를 보여준다",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "지금 환율 어때?",
+      "expected_output": "현재 KRW/USD, KRW/CNY 환율을 조회하여 보여준다",
+      "files": []
+    }
+  ]
+}
